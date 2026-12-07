@@ -13,7 +13,6 @@ Fine-tuning **Qwen2.5-1.5B-Instruct** with 4-bit QLoRA (`NF4`) to classify incom
 - [Repository Structure](#repository-structure)
 - [Setup and Usage](#setup-and-usage)
 - [Tech Stack](#tech-stack)
-- [Limitations and Next Steps](#limitations-and-next-steps)
 
 ---
 
@@ -130,7 +129,6 @@ qlora-llm-fine-tuning/
        └── results/
            ├── confusion_matrix.png
 ```
-
 ---
 
 ## Setup and Usage
@@ -160,7 +158,9 @@ python intent-classification/evaluation/benchmark_latency.py \
     --adapter_dir outputs/qwen2.5-1.5b-intent-qlora \
     --test_file data/test.jsonl \
     --skip_gpt4
+```
 
+---
 
 ## Tech Stack
 
@@ -172,5 +172,3 @@ python intent-classification/evaluation/benchmark_latency.py \
 | Supporting libraries | `peft`, `bitsandbytes`, `accelerate`, `datasets` |
 | Dataset | Bitext customer support dataset (public) |
 | Hardware | Single 16 GB T4-class consumer/cloud GPU |
-
----
